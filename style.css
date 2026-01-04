@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f7f7f7;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  background: #fff;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.logo {
+  font-weight: bold;
+}
+
+nav a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: #555;
+}
+
+nav a:hover {
+  color: orange;
+}
+
+/* RIGHT */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.cart {
+  width: 25px;
+  cursor: pointer;
+}
+
+.avatar {
+  width: 40px;
+  border-radius: 50%;
+}
+
+/* PRODUCT */
+.product-card {
+  background: #fff;
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+  max-width: 900px;
+  margin: 40px auto;
+  border-radius: 12px;
+}
+
+/* LEFT */
+.product-images {
+  width: 45%;
+}
+
+.main-img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.thumbs {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.thumbs img {
+  width: 60px;
+  border-radius: 8px;
+}
+
+/* RIGHT */
+.product-info {
+  width: 55%;
+}
+
+.brand {
+  color: orange;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+h1 {
+  margin: 15px 0;
+}
+
+.desc {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.price-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.price {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.discount {
+  background: #ffe5cc;
+  color: orange;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.old-price {
+  color: #aaa;
+  text-decoration: line-through;
+  display: block;
+  margin-top: 5px;
+}
+
+.cart-area {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.qty {
+  display: flex;
+  align-items: center;
+  background: #f1f1f1;
+  border-radius: 8px;
+}
+
+.qty button {
+  border: none;
+  background: none;
+  font-size: 20px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.qty span {
+  padding: 0 10px;
+  font-weight: bold;
+}
+
+.add-cart {
+  background: orange;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+   
